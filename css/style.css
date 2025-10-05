@@ -1,0 +1,68 @@
+/* Body styles */
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(45deg, #ff69b4, #ff1493, #db7093);
+  background-size: 400% 400%;
+  animation: gradientAnimation 5s ease infinite;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* Wrapper styles */
+.wrapper {
+  text-align: center;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading and paragraph styles */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+/* Button styles */
+button {
+  background-color: #00bcd4;
+  color: white;
+  padding: 15px 25px;
+  font-size: 18px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background-color: #0097a7;
+}
+
+button:active {
+  transform: scale(0.9);
+}
+
+/* Animation for the background gradient */
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
